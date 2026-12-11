@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aprendendo JavaScript</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 30px;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Aprendendo JavaScript</h1>
+
+    <p>Este site foi criado para apresentar um pouco sobre JavaScript.</p>
+
+    <h2>O que é JavaScript?</h2>
+
+    <p>
+        JavaScript é uma linguagem de programação usada para
+        deixar os sites mais interativos.
+    </p>
+
+    <h2>Variáveis</h2>
+
+    <p>As variáveis servem para guardar informações.</p>
+
+    <p>Exemplo:</p>
+
+    <p>let nome = "João";</p>
+    <p>let idade = 17;</p>
+
+    <h2>Operadores</h2>
+
+    <p>Os operadores servem para fazer cálculos.</p>
+
+    <p>Exemplo: 10 + 5 = 15</p>
+
+    <h2>Exercício de soma</h2>
+
+    <p>Digite dois números:</p>
+
+    <input type="number" id="n1">
+    <input type="number" id="n2">
+
+    <button onclick="somar()">Somar</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function somar() {
+            let num1 = Number(document.getElementById("n1").value);
+            let num2 = Number(document.getElementById("n2").value);
+
+            let resultado = num1 + num2;
+
+            document.getElementById("resultado").innerHTML = resultado;
+        }
+    </script>
+
+</body>
+</html>
